@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIRAI #167 Press Kit</title>
+<meta name="description" content="Press kit for MIRAI #167, a 2D pixel-art action-adventure runner by Orangenap Studio: fact sheet, trailers, gameplay footage, screenshots, key art, logos and awards.">
+<meta property="og:title" content="MIRAI #167 Press Kit">
+<meta property="og:description" content="Fact sheet, trailers, screenshots, brand files, logos and key art for MIRAI #167.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mirai167game.com/presskit.html">
+<meta property="og:image" content="https://mirai167game.com/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mirai167game.com/presskit.html">
+<meta name="theme-color" content="#0b0d14">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&family=Jersey+10&family=Jersey+15&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#0b0d14;--ink2:#11141e;--ink3:#191d2b;--line:#252b3d;--hair:rgba(241,240,234,.12);--bone:#f1f0ea;--soft:#c8cbd5;--mute:#8f95a8;--lime:#b6f20a;--lime-d:#4f6b00;--red:#ff3131;--blue:#4a78ff;
+--px:polygon(0 4px,4px 4px,4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% calc(100% - 4px),calc(100% - 4px) calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,4px calc(100% - 4px),0 calc(100% - 4px));
+--split:-3px 0 0 var(--red),3px 0 0 var(--blue);
+--disp:'Jersey 10',ui-monospace,monospace;--disp-s:'Jersey 15',ui-monospace,monospace;--text:'Archivo',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:var(--ink);color:var(--bone);font:400 16px/1.65 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+svg.i{width:20px;height:20px;fill:currentColor;flex:none}
+p{margin:0 0 1em}
+.cap{font:600 11px/1.3 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+
+/* buttons */
+.btn{--bg:var(--lime);--fg:var(--ink);--sh:var(--lime-d);display:inline-flex;text-decoration:none;filter:drop-shadow(0 5px 0 var(--sh));transition:transform .12s,filter .12s}
+.btn>span{display:inline-flex;align-items:center;gap:11px;min-height:54px;padding:8px 22px 8px 18px;background:var(--bg);color:var(--fg);clip-path:var(--px)}
+.btn svg{width:16px;height:16px;fill:currentColor;shape-rendering:crispEdges;flex:none}
+.btn .bt{font:400 30px/1 var(--disp);white-space:nowrap;padding-bottom:2px}
+.btn:hover{transform:translateY(2.5px);filter:drop-shadow(0 2.5px 0 var(--sh))}
+.btn:active{transform:translateY(5px);filter:none}
+
+/* small buttons */
+.key{display:inline-flex;align-items:center;gap:9px;height:40px;padding:0 14px 0 13px;border:0;border-radius:0;background:var(--ink2);color:var(--bone);text-decoration:none;cursor:pointer;white-space:nowrap;
+ box-shadow:inset 0 0 0 1px rgba(241,240,234,.24),0 4px 0 #000;font:400 21px/1 var(--disp-s);transition:background .15s,color .15s,box-shadow .12s,translate .12s}
+.key svg{width:11px;height:11px;fill:currentColor;shape-rendering:crispEdges;flex:none}
+.key small{font:500 13px/1 var(--text);color:var(--mute);transition:color .15s}
+.key:hover{background:var(--bone);color:var(--ink);box-shadow:inset 0 0 0 1px var(--bone),0 2px 0 #000;translate:0 2px}
+.key:hover small{color:#5b6070}
+.key:active{translate:0 4px;box-shadow:inset 0 0 0 1px var(--bone),0 0 0 #000}
+
+/* side menu */
+.sitenav{--p:0;position:fixed;z-index:15;right:clamp(10px,1.8vw,26px);top:50%;translate:0 -50%;display:grid;gap:clamp(24px,4.6vh,42px);justify-items:end;padding:6px 0}
+.sn-line{position:absolute;right:12px;top:17px;bottom:17px;width:2px;background:rgba(241,240,234,.16)}
+.sn-fill{position:absolute;left:0;right:0;top:0;height:calc(var(--p) * 100%);background:var(--lime)}
+.sn-g{position:relative;display:flex;flex-direction:row-reverse;align-items:center;gap:8px}
+.sn-m{position:relative;display:flex;flex-direction:row-reverse;align-items:center;gap:12px;min-height:26px;text-decoration:none;color:var(--bone)}
+.sitenav b{flex:none;width:26px;height:26px;display:grid;place-items:center}
+.sitenav b::before{content:"";width:11px;height:11px;rotate:45deg;background:var(--ink);box-shadow:inset 0 0 0 2px rgba(241,240,234,.5);transition:background .2s,box-shadow .2s,scale .2s}
+.sn-m.done b::before{background:var(--soft);box-shadow:none}
+.sn-m.on b{filter:drop-shadow(-2px 0 rgba(255,49,49,.85)) drop-shadow(2px 0 rgba(74,120,255,.85))}
+.sn-m.on b::before{background:var(--lime);box-shadow:none;scale:1.3}
+.sn-m:hover:not(.on) b::before{box-shadow:inset 0 0 0 2px var(--bone)}
+.sn-m span{font:400 22px/1 var(--disp-s);white-space:nowrap;padding:6px 11px 7px;background:rgba(11,13,20,.94);box-shadow:0 0 0 1px var(--hair);opacity:0;translate:8px 0;pointer-events:none;transition:opacity .2s,translate .2s}
+.sn-m:hover span,.sn-m:focus-visible span,.sn-m.flash span{opacity:1;translate:0 0}
+.sn-m.on span{color:var(--bone);text-shadow:-1px 0 rgba(255,49,49,.75),1px 0 rgba(74,120,255,.75)}
+.sn-m em{font-style:normal}.sn-m .ls{display:none}
+@media (min-width:761px){
+ .sitenav:hover .sn-m span,.sitenav:focus-within .sn-m span{opacity:1;translate:0 0}
+ .sitenav:hover .sn-m:not(:hover):not(.on) span{color:var(--mute)}
+ .sitenav{pointer-events:none}.sitenav b{pointer-events:auto}.sitenav::before{content:"";position:absolute;top:-6px;bottom:-6px;right:-8px;width:42px;pointer-events:auto}.sitenav:hover::before{top:-10px;bottom:-10px;right:-10px;left:-24px;width:auto}.sitenav:hover a{pointer-events:auto}
+}
+@media (max-width:760px){
+ .sitenav{left:0;right:0;top:0;translate:0 -110%;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;justify-items:center;padding:10px 6px 8px;background:rgba(12,14,22,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line);transition:translate .3s}
+ .sitenav.show{translate:0 0}
+ .sn-m{flex-direction:column;gap:6px}
+ .sn-m span{opacity:1;translate:0 0;background:none;padding:0;box-shadow:none;font:600 min(9px,2.5vw)/1.2 var(--text);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+ .sn-m.on span{color:var(--bone);text-shadow:none}
+ .sn-m .lf{display:none}.sn-m .ls{display:inline}
+ .sn-line{right:auto;left:7%;width:86%;top:22px;bottom:auto;height:2px}
+ .sn-fill{left:0;top:0;bottom:0;right:auto;height:auto;width:calc(var(--p) * 100%)}
+ html{scroll-padding-top:84px}
+}
+
+/* cover */
+.cover{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(340px,40vw,560px);display:grid;align-content:end;justify-items:center;text-align:center;padding:40px max(5vw,16px) clamp(36px,5vw,60px)}
+.cover>.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2}
+.cover::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 46% 52% at 50% 72%,rgba(12,14,22,.75),transparent),linear-gradient(180deg,rgba(12,14,22,.2),rgba(12,14,22,.4) 45%,rgba(12,14,22,.92) 85%,var(--ink))}
+.cover h1{margin:0 0 14px}
+.sec-h{font:400 48px/1 var(--disp);color:var(--bone);text-transform:uppercase;letter-spacing:.02em;text-shadow:calc(-1em/40) 0 rgba(255,49,49,.7),calc(1em/40) 0 rgba(74,120,255,.7),0 4px 0 #000;cursor:default;white-space:nowrap}
+.sec-h.rw{animation:jit .1s steps(2) infinite}
+@keyframes jit{50%{translate:calc(1em/20) 0;text-shadow:calc(-1em/14) 0 var(--red),calc(1em/14) 0 var(--blue),0 4px 0 #000}}
+@media (min-width:1280px){.sec-h{font-size:60px}}
+.cover p{margin:0 0 26px;color:#e8e8ee;font-size:clamp(16px,1.3vw,18px);max-width:54ch;text-shadow:0 2px 6px rgba(0,0,0,.9)}
+.cover small{display:block;margin-top:20px;font-size:13px;color:var(--mute);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+.back{position:absolute;top:18px;left:max(4vw,16px);z-index:2}
+.cover .key:not(:hover){background:rgba(17,20,30,.82)}
+
+/* floating button */
+.fab{position:fixed;z-index:12;right:clamp(16px,2vw,28px);bottom:clamp(16px,2vw,28px);opacity:0;visibility:hidden;translate:0 16px;transition:opacity .25s,translate .25s,visibility 0s .25s,transform .12s,filter .12s}
+.fab.show{opacity:1;visibility:visible;translate:0 0;transition:opacity .25s,translate .25s,transform .12s,filter .12s}
+.fab>span{min-height:46px;padding:6px 18px 6px 15px}
+.fab .bt{font-size:25px}
+@media (min-width:761px){.fab{right:clamp(70px,6vw,96px)}}
+@media (max-width:760px){.fab{left:16px;right:16px}.fab>span{width:100%;justify-content:center}}
+
+/* layout */
+.doc{max-width:1240px;margin:0 auto;padding:clamp(36px,5vw,64px) max(5vw,16px,calc(5vw + 40px)) clamp(64px,8vw,110px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,310px) minmax(0,1fr);gap:clamp(28px,4.5vw,72px);align-items:start}
+.facts{position:sticky;top:28px;max-height:calc(100vh - 56px);max-height:calc(100svh - 56px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent;
+ padding:24px 22px 18px;background:linear-gradient(90deg,var(--red) 50%,var(--blue) 50%) top/100% 3px no-repeat,var(--ink2);box-shadow:inset 0 0 0 1px var(--hair)}
+.facts h2{margin:0 0 14px;font:400 30px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em;text-shadow:calc(-1em/40) 0 rgba(255,49,49,.7),calc(1em/40) 0 rgba(74,120,255,.7),0 3px 0 #000}
+.facts dl{margin:0}
+.facts dl div{padding:9px 0;border-top:1px solid var(--line)}
+.facts dt{font:600 10.5px/1.3 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.facts dd{margin:3px 0 0;font-size:15px;line-height:1.4}
+.facts dd a{color:var(--bone)}
+.facts dd a:hover{color:var(--lime)}
+.facts .soc{margin:10px 0 0 -10px}
+.soc{display:flex;gap:2px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.soc a{width:40px;height:40px;display:grid;place-items:center;color:var(--bone);opacity:.82;transition:color .15s,opacity .15s}
+.soc a:hover{color:var(--lime);opacity:1}
+.soc svg.i{width:18px;height:18px}
+
+.main,.group{display:grid;gap:clamp(48px,5vw,64px)}
+.sec{scroll-margin-top:28px}
+.sec h2{margin:0 0 20px;font:400 40px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em;color:var(--bone);text-shadow:calc(-1em/40) 0 rgba(255,49,49,.7),calc(1em/40) 0 rgba(74,120,255,.7),0 3px 0 #000}
+.sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin-bottom:22px}
+.sec-head h2{margin:0}
+.sec-head .keys{display:flex;flex-wrap:wrap;gap:10px}
+.sec>p,.sec li{color:var(--soft)}
+.sec>p{max-width:66ch}
+.sec a:not(.key):hover{color:var(--lime)}
+.feat{margin:0;padding:0;list-style:none;display:grid;gap:11px;max-width:66ch}
+.feat li{position:relative;padding-left:24px}
+.feat li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;rotate:45deg;background:var(--soft)}
+.feat b{color:var(--bone);font-weight:600}
+
+/* trailers */
+.video{position:relative;aspect-ratio:16/9;background:#000;box-shadow:0 0 0 1px var(--hair)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.trl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px;margin-top:18px}
+.trl-i{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px;padding:8px 12px 8px 8px;border:0;background:var(--ink2);color:var(--soft);text-align:left;cursor:pointer;box-shadow:inset 0 0 0 1px var(--hair),0 4px 0 #000;transition:background .15s,box-shadow .12s,translate .12s}
+.trl-th{position:relative;display:block;width:96px;aspect-ratio:16/9;background:var(--ink3);overflow:hidden}
+.trl-th img{width:100%;height:100%;object-fit:cover;opacity:.7;transition:opacity .15s}
+.trl-th i{position:absolute;inset:0;display:grid;place-items:center}
+.trl-th svg{width:9px;height:12px;fill:var(--bone);shape-rendering:crispEdges;filter:drop-shadow(0 1px 0 rgba(0,0,0,.8))}
+.trl-m{display:grid;gap:3px}
+.trl-m em{font:600 10.5px/1.2 var(--text);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.trl-t{font:400 21px/1.05 var(--disp-s);color:var(--bone)}
+.trl-i:hover{translate:0 2px;box-shadow:inset 0 0 0 1px rgba(241,240,234,.4),0 2px 0 #000}
+.trl-i:hover img{opacity:1}
+.trl-i:active{translate:0 4px;box-shadow:inset 0 0 0 1px rgba(241,240,234,.4),0 0 0 #000}
+.trl-i.on{background:var(--ink3);box-shadow:inset 0 0 0 1px rgba(241,240,234,.4),0 4px 0 #000;cursor:default;translate:0 0}
+.trl-i.on .trl-th{box-shadow:var(--split)}
+.trl-i.on .trl-th{overflow:visible}
+.trl-i.on img{opacity:1}
+.trl-i.on .trl-th i{display:none}
+.trl-i.on .trl-m em{color:var(--lime)}
+.trl-i.on .trl-m em::before{content:"";display:inline-block;width:6px;height:6px;rotate:45deg;background:var(--lime);margin-right:7px;vertical-align:1px}
+
+/* screenshots */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.grid button,.art button{display:block;padding:0;border:0;background:#000;cursor:zoom-in;transition:box-shadow .15s}
+.grid button:first-child{grid-column:1/-1}
+.grid button:hover,.art button:hover,.grid button:focus-visible,.art button:focus-visible{box-shadow:var(--split);outline:0}
+.grid img{width:100%;aspect-ratio:1920/1008;object-fit:cover}
+.art{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+.art img{width:100%;height:100%;object-fit:cover}
+.art .w{grid-column:1/-1}
+.art .w img{aspect-ratio:3840/1240}
+
+/* colors */
+.sw{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sw button{width:100%;display:grid;gap:3px;padding:0 0 12px;border:0;background:var(--ink2);color:var(--bone);text-align:left;cursor:copy;box-shadow:inset 0 0 0 1px var(--hair);transition:translate .12s}
+.sw i{display:block;aspect-ratio:4/3;margin-bottom:9px;background:var(--c);box-shadow:inset 0 0 0 1px var(--hair)}
+.sw b,.sw code,.sw small{padding:0 12px}
+.sw b{font:400 21px/1.05 var(--disp-s)}
+.sw code{font:600 13px/1.3 var(--text);letter-spacing:.06em;color:var(--bone)}
+.sw small{font-size:12.5px;line-height:1.35;color:var(--mute)}
+.sw button:hover{translate:0 -2px}
+.sw button.ok code{color:var(--lime)}
+
+/* fonts */
+.font{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:20px 22px;background:var(--ink2);box-shadow:inset 0 0 0 1px var(--hair)}
+.font h3{margin:4px 0 2px;font:400 30px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em}
+.font p{margin:0;font-size:14px;color:var(--mute)}
+
+/* logos */
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.logos figure{margin:0;display:grid;place-items:center;min-height:150px;padding:22px 22px 14px;background:var(--ink2);box-shadow:inset 0 0 0 1px var(--hair)}
+.logos figure.light{background:#ecebe6}
+.logos figure img{max-height:96px;width:auto;object-fit:contain}
+.logos figcaption{align-self:end;margin-top:12px;font:600 10.5px/1.3 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.logos .light figcaption{color:#666}
+.logos.one{grid-template-columns:minmax(0,1fr)}
+.logos.one figure{min-height:0;padding:clamp(36px,6vw,72px) 24px}
+.logos.one img{width:min(460px,100%);max-height:none;height:auto}
+.studio-logos{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}
+.studio-logos figure{min-height:170px}
+.studio-logos img{max-height:80px;max-width:100%;width:auto;height:auto}
+
+/* awards */
+.ros{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(10px,3vw,40px);margin:12px 0 0;padding:0;list-style:none}
+.ros li{flex:0 1 clamp(96px,22vw,190px)}
+.ros img{width:100%;height:auto;opacity:.92}
+.ros-h{display:flex;align-items:center;gap:12px;margin:0}
+.ros-h::after{content:"";flex:1;height:1px;background:var(--line)}
+.ros+.ros-h{margin-top:clamp(28px,3vw,40px)}
+
+/* about us, downloads */
+.credits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin:0}
+.credits div{padding:11px 0;border-top:1px solid var(--line)}
+.credits dt{font:600 10.5px/1.3 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.credits dd{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:3px 0 0;font-weight:500}
+.who{display:inline-flex;gap:3px;margin:-6px 0 -6px 2px}
+.credits dd.pair{display:grid;gap:8px}
+.pair>span{display:flex;flex-wrap:wrap;align-items:center;column-gap:10px}
+.credits .lead-row{grid-column:1/-1}
+.lead-row dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
+.lead{display:flex;flex-wrap:wrap;align-items:center;column-gap:6px}
+.lead b{font-size:18px;font-weight:600}
+.lead small{flex-basis:100%;font-size:13.5px;font-weight:400;color:var(--mute)}
+.who a,.who button{position:relative;width:24px;height:28px;display:grid;place-items:center;padding:0;border:0;background:none;color:var(--mute);cursor:pointer;transition:color .15s}
+.who a:hover,.who button:hover{color:var(--lime)}
+.who button:is(:hover,:focus-visible,.ok)::after{content:attr(data-tip);position:absolute;z-index:2;bottom:calc(100% + 2px);left:50%;translate:-50% 0;padding:5px 7px;background:var(--bone);color:var(--ink);font:600 11px/1 var(--text);letter-spacing:.02em;white-space:nowrap;pointer-events:none}
+.who svg.i{width:15px;height:15px}
+.downloads{padding:24px 24px 28px;background:var(--ink2);box-shadow:inset 0 0 0 1px var(--hair)}
+.downloads>p{margin:0;color:var(--mute);font-size:15px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+
+/* viewer */
+.lb{position:fixed;inset:0;z-index:20;background:rgba(6,7,12,.96);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:56px max(2vw,8px) 40px}
+.lb img{width:100%;max-height:calc(100svh - 120px);object-fit:contain;margin:auto}
+.lb button{width:50px;height:50px;display:grid;place-items:center;padding:0;border:0;border-radius:0;background:var(--ink2);color:var(--bone);cursor:pointer;
+ box-shadow:inset 0 0 0 1px rgba(241,240,234,.24),0 4px 0 #000;transition:background .15s,color .15s,box-shadow .12s,translate .12s}
+.lb button:hover{background:var(--bone);color:var(--ink);box-shadow:inset 0 0 0 1px var(--bone),0 2px 0 #000;translate:0 2px}
+.lb button:active{translate:0 4px;box-shadow:inset 0 0 0 1px var(--bone),0 0 0 #000}
+.lb button svg{width:13px;height:13px;fill:currentColor}
+.lb .x{position:absolute;top:10px;right:max(2vw,8px)}
+.lb .n{position:absolute;bottom:14px;left:0;right:0;text-align:center;font:400 24px/1 var(--disp-s);letter-spacing:.04em;color:var(--bone);margin:0;font-variant-numeric:tabular-nums}
+.lb .n b{font-weight:400;color:var(--lime)}
+
+/* footer */
+.ft-bar{background:var(--ink);box-shadow:0 -1px 0 var(--line);padding:22px max(5vw,16px)}
+.ft-bar-in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;font-size:14px;color:var(--mute)}
+.ft-bar a{color:var(--bone)}
+.ft-bar a:hover{color:var(--lime)}
+.studio{display:flex;align-items:center;gap:16px}
+.studio img{width:140px;height:auto}
+
+@media (max-width:980px){
+ .doc{grid-template-columns:minmax(0,1fr);padding-right:max(5vw,16px)}
+ .facts{position:static;max-height:none;overflow:visible}
+}
+@media (max-width:600px){
+ .sec-h{font-size:36px}
+ .cover{padding-top:96px}
+ .btn .bt{font-size:26px}
+ .sec h2{font-size:34px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .art,.credits,.lead-row dd{grid-template-columns:minmax(0,1fr)}
+ .logos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .logos.one figure{grid-column:auto}
+ .sw{grid-template-columns:minmax(0,1fr);gap:8px}
+ .sw button{grid-template-columns:64px minmax(0,1fr);column-gap:14px;row-gap:2px;padding:0}
+ .sw i{grid-row:1/4;aspect-ratio:auto;height:100%;margin:0}
+ .sw b,.sw code,.sw small{padding:0}
+ .sw b{padding-top:10px}
+ .sw small{padding-bottom:10px}
+ .ft-bar-in{flex-direction:column;text-align:center}
+ .lb{grid-template-columns:minmax(0,1fr);padding:60px 8px 80px}
+ .lb .pv,.lb .nx{position:absolute;bottom:16px}.lb .pv{left:16px}.lb .nx{right:16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 3.2V17h16V8.2l-8 5-8-5ZM19.2 7H4.8L12 11.5 19.2 7Z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol><symbol id="i-bluesky" viewBox="0 0 24 24"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol></svg>
+
+<main>
+<!-- menu -->
+<nav class="sitenav" id="sitenav" aria-label="Press kit sections">
+  <div class="sn-line" aria-hidden="true"><i class="sn-fill"></i></div>
+  <div class="sn-g"><a class="sn-m" href="#top"><b></b><span>Start</span></a></div>
+  <div class="sn-g"><a class="sn-m" href="#about"><b></b><span>About</span></a></div>
+  <div class="sn-g"><a class="sn-m" href="#media"><b></b><span>Media</span></a></div>
+  <div class="sn-g"><a class="sn-m" href="#branding"><b></b><span>Branding</span></a></div>
+  <div class="sn-g"><a class="sn-m" href="#awards"><b></b><span>Awards</span></a></div>
+  <div class="sn-g"><a class="sn-m" href="#about-us"><b></b><span>About us</span></a></div>
+  <div class="sn-g"><a class="sn-m" href="#files"><b></b><span><em class="lf">Downloads</em><em class="ls">Files</em></span></a></div>
+</nav>
+
+<section class="cover" id="top">
+  <a class="key back" href="index.html"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h7v1H0zM1 2h1v3H1zM2 1h1v5H2zM3 0h1v1H3zM3 6h1v1H3z"/></svg>Back to site</a>
+  <img class="bg" src="assets/press/keyart-wide.jpg" alt="MIRAI #167 key art">
+  <h1 class="sec-h" id="pkTitle">Press kit</h1>
+  <p>Everything you need to write about, stream or feature MIRAI #167.</p>
+  <a class="btn dl-all" href="https://drive.google.com/drive/folders/1BJt9G1owlnbKt-j8xucyyn-uZfJ-cx1V?usp=drive_link" target="_blank" rel="noopener"><span><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg><b class="bt">Download press kit</b></span></a>
+  <small>Google Drive · logos, key art, screenshots</small>
+</section>
+
+<div class="doc">
+  <aside class="facts" id="factsheet">
+    <h2>Fact sheet</h2>
+    <dl>
+      <div><dt>Developer and publisher</dt><dd>Orangenap Studio</dd></div>
+      <div><dt>Based in</dt><dd>Porto, Portugal</dd></div>
+      <div><dt>Release date</dt><dd>2027</dd></div>
+      <div><dt>Platform</dt><dd>PC (<a href="https://store.steampowered.com/app/1769140/MIRAI_167/">Steam</a>)</dd></div>
+      <div><dt>Genre</dt><dd>Action-Adventure, Runner</dd></div>
+      <div><dt>Languages</dt><dd>English, Portuguese - Portugal, Portuguese - Brazil, Simplified Chinese, Japanese, Russian</dd></div>
+      <div><dt>Press contact</dt><dd><a href="mailto:orangenapstudio@gmail.com">orangenapstudio@gmail.com</a></dd></div>
+    </dl>
+    <ul class="soc">
+      <li><a href="https://discord.gg/qmnrTgnQ9r" aria-label="Discord"><svg class="i"><use href="#i-discord"/></svg></a></li>
+      <li><a href="https://x.com/orangenapstudio" aria-label="X"><svg class="i"><use href="#i-x"/></svg></a></li>
+      <li><a href="https://bsky.app/profile/orangenapstudio.bsky.social" aria-label="Bluesky"><svg class="i"><use href="#i-bluesky"/></svg></a></li>
+      <li><a href="https://www.instagram.com/orangenapstudio" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@orangenapstudio" aria-label="TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@orangenapstudio" aria-label="YouTube"><svg class="i"><use href="#i-youtube"/></svg></a></li>
+    </ul>
+  </aside>
+
+  <div class="main">
+    <!-- about -->
+    <div class="group" id="about">
+      <section class="sec" id="pitch">
+        <h2>Pitch</h2>
+        <p>MIRAI #167 is a 2D pixel-art action-adventure game where the player controls two characters at once, rewinding time and jumping through portals. Embark on a frantic adventure to save humanity in a world where AI surpasses human control – upgrade your characters, break records and rewrite history before it's too late!</p>
+      </section>
+
+      <section class="sec" id="description">
+        <h2>Description</h2>
+        <p>MIRAI #167 is a 2D pixel-art runner in which the player controls two characters on the same screen, switching between them to use their different abilities. Fight with melee attacks, deflect gunfire back at enemies and throw objects from the environment, while dashing, sliding and jumping through each level. Both characters can be upgraded through a skill tree at any time.</p>
+        <p>It's a story-driven experience that blends fast action with time-bending mechanics: every mistake can be rewound and retried.</p>
+      </section>
+
+      <section class="sec" id="story">
+        <h2>Story</h2>
+        <p>In the future, intelligent robots have taken control. Jonas, a remorseful programmer, must confront the machines he helped create. Across time, MIRAI #167, a time-travelling robot of Jonas's own design, is sent back from the future to stop him and rewrite history.</p>
+      </section>
+
+      <section class="sec" id="features">
+        <h2>Features</h2>
+        <ul class="feat">
+          <li><b>Two characters at once.</b> Swap between Jonas and MIRAI #167 on the fly in fast-paced gameplay.</li>
+          <li><b>Challenging and frenetic gameplay.</b> Melee, deflected bullets, thrown objects, dashes, slides and jumps.</li>
+          <li><b>Rewind time.</b> Jump back a few seconds after each hit to fix mistakes and try again.</li>
+          <li><b>Flexible skill tree.</b> Upgrade both characters and shape your playstyle at any time.</li>
+          <li><b>Unique and complex narrative.</b> Experience a cinematic, story-driven adventure seamlessly integrated into gameplay.</li>
+          <li><b>Distinct pixel-art aesthetic.</b> High-detail backgrounds paired with lower-resolution characters.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- media -->
+    <div class="group" id="media">
+      <section class="sec" id="trailers">
+        <div class="sec-head"><h2>Trailers</h2><div class="keys"><a class="key" href="https://drive.google.com/drive/folders/1rgeZI67ITkMctusrDamkttu1h2SCwjaR?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Trailers <small>Drive</small></a><a class="key" href="https://drive.google.com/drive/folders/1Df2oYjSZqseTBTqDBclngk-3Vd9CIBTs?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Gameplay footage <small>Drive</small></a></div></div>
+        <div class="video"><iframe src="https://www.youtube.com/embed/PJi0PRCxH0E?rel=0" title="MIRAI #167 Announcement Trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="trl" role="group" aria-label="Choose a trailer">
+          <button class="trl-i on" data-yt="PJi0PRCxH0E" data-title="Announcement Trailer" aria-pressed="true"><span class="trl-th"><img src="https://i.ytimg.com/vi/PJi0PRCxH0E/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 6 8"><path d="M0 0h2v8H0zM2 1h2v6H2zM4 2h1v4H4zM5 3h1v2H5z"/></svg></i></span><span class="trl-m"><em></em><span class="trl-t">Announcement Trailer</span></span></button>
+          <button class="trl-i" data-yt="DArIzcMp8yc" data-title="Demo Launch Trailer" aria-pressed="false"><span class="trl-th"><img src="https://i.ytimg.com/vi/DArIzcMp8yc/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 6 8"><path d="M0 0h2v8H0zM2 1h2v6H2zM4 2h1v4H4zM5 3h1v2H5z"/></svg></i></span><span class="trl-m"><em></em><span class="trl-t">Demo Launch Trailer</span></span></button>
+        </div>
+      </section>
+
+      <section class="sec" id="screenshots">
+        <div class="sec-head"><h2>Screenshots</h2><a class="key" href="https://drive.google.com/drive/folders/1SFsiUl-q1TPAbSC7iWWHCJBYVOfJUhe0?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>All screenshots <small>Drive</small></a></div>
+        <div class="grid" id="shots">
+          <button><img loading="lazy" src="assets/screens/07.jpg" alt="A wrecked, debris-filled landscape"></button>
+          <button><img loading="lazy" src="assets/screens/02.jpg" alt="Scientists gathered around a glowing green stasis tube in a lab"></button>
+          <button><img loading="lazy" src="assets/screens/03.jpg" alt="MIRAI #167 in a space station corridor above Jonas dashing through a blue-lit train"></button>
+          <button><img loading="lazy" src="assets/screens/01.jpg" alt="Split-screen run: MIRAI #167 fires near a green portal in a space station while Jonas runs down a hallway below"></button>
+          <button><img loading="lazy" src="assets/screens/04.jpg" alt="MIRAI #167 fighting in a lab of green tubes above an office floor"></button>
+          <button><img loading="lazy" src="assets/screens/05.jpg" alt="Purple energy spikes in an office above a prison corridor"></button>
+          <button><img loading="lazy" src="assets/screens/10.jpg" alt="Combat in a ruined red building above a burning office"></button>
+          <button><img loading="lazy" src="assets/screens/06.jpg" alt="Skill tree screen"></button>
+          <button><img loading="lazy" src="assets/screens/09.jpg" alt="A late-night conversation in a dark blue room"></button>
+          <button><img loading="lazy" src="assets/screens/08.jpg" alt="Jonas talking at a bar"></button>
+        </div>
+      </section>
+    </div>
+
+    <!-- branding -->
+    <div class="group" id="branding">
+      <section class="sec" id="brand">
+        <div class="sec-head"><h2>Layered key art</h2><a class="key" href="https://drive.google.com/file/d/17kM_JaOeyGNMeKwIc1LaTRdLSg70rZII/view?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Key art <small>.psd</small></a></div>
+        <p>Making a thumbnail, banner or cover? Download the key art as a Photoshop file with its elements on separate layers, so you can move, crop and resize them to fit your own format.</p>
+      </section>
+
+      <section class="sec" id="colors">
+        <h2>Colors</h2>
+        <ul class="sw" aria-label="Main colours of the key art. Select a colour to copy its code.">
+          <li><button style="--c:#71d610" data-hex="#71D610"><i></i><b>Portal green</b><code>#71D610</code><small>RGB 113 214 16</small></button></li>
+          <li><button style="--c:#c21107" data-hex="#C21107"><i></i><b>Red sky</b><code>#C21107</code><small>RGB 194 17 7</small></button></li>
+          <li><button style="--c:#1d4c8d" data-hex="#1D4C8D"><i></i><b>Night blue</b><code>#1D4C8D</code><small>RGB 29 76 141</small></button></li>
+          <li><button style="--c:#ce0f88" data-hex="#CE0F88"><i></i><b>Neon pink</b><code>#CE0F88</code><small>RGB 206 15 136</small></button></li>
+          <li><button style="--c:#8c908d" data-hex="#8C908D"><i></i><b>Steel</b><code>#8C908D</code><small>RGB 140 144 141</small></button></li>
+          <li><button style="--c:#191614" data-hex="#191614"><i></i><b>Shadow</b><code>#191614</code><small>RGB 25 22 20</small></button></li>
+        </ul>
+      </section>
+
+      <section class="sec" id="fonts">
+        <h2>Fonts</h2>
+        <div class="font">
+          <div><p class="cap">Logo font</p><h3>Ethnocentric</h3><p>By Typodermic Fonts</p></div>
+          <a class="key" href="https://typodermicfonts.com/ethnocentric/"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Ethnocentric <small>typodermicfonts.com</small></a>
+        </div>
+      </section>
+
+      <section class="sec" id="logos">
+        <div class="sec-head"><h2>Logos</h2><a class="key" href="https://drive.google.com/drive/folders/1H2l3q6MWM7lNfxBHlF6tcAhVQx6kLnxo?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Game logo <small>Drive</small></a></div>
+        <div class="logos one">
+          <figure><img src="assets/logo.png" alt="MIRAI #167 logo" loading="lazy"></figure>
+        </div>
+      </section>
+
+      <section class="sec" id="templates">
+        <div class="sec-head"><h2>Templates</h2><a class="key" href="https://drive.google.com/drive/folders/10yCCKl-Tk2_KTNXxtJWrqVez5o9vTD9l?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Key art <small>Drive</small></a></div>
+        <div class="art" id="arts">
+          <button class="w"><img loading="lazy" src="assets/press/keyart-wide.jpg" alt="Key art, wide banner"></button>
+          <button><img loading="lazy" src="assets/press/keyart-16x9.jpg" alt="Key art, 16:9"></button>
+          <button><img loading="lazy" src="assets/press/keyart-square.jpg" alt="Key art, square"></button>
+        </div>
+      </section>
+    </div>
+
+    <!-- awards -->
+    <div class="group" id="awards">
+      <section class="sec" id="awards-list">
+        <h2>Awards</h2>
+        <p class="cap ros-h">Nominee</p>
+        <ul class="ros">
+          <li><img src="assets/awards/tokyo-indie-games-summit-2026.webp" width="600" height="360" loading="lazy" alt="Nominee, Adrenaline Rush award, Tokyo Indie Games Summit 2026"></li>
+          <li><img src="assets/awards/devgamm-2025.webp" width="600" height="360" loading="lazy" alt="Nominee, Best Game from Portugal, DevGAMM Lisbon 2025"></li>
+          <li><img src="assets/awards/indie-x-2025.webp" width="600" height="360" loading="lazy" alt="Nominee, Best Portuguese Game, Indie X 2025"></li>
+        </ul>
+        <p class="cap ros-h">Official selection</p>
+        <ul class="ros">
+          <li><img src="assets/awards/tiny-teams-2025.webp" width="600" height="360" loading="lazy" alt="Official selection, Tiny Teams 2025"></li>
+          <li><img src="assets/awards/sxsw-sydney-2025.webp" width="600" height="360" loading="lazy" alt="Official selection, SXSW Sydney 2025"></li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- about us -->
+    <div class="group" id="about-us">
+      <section class="sec" id="studio">
+        <div class="sec-head"><h2>About Orangenap Studio</h2><a class="key" href="https://drive.google.com/drive/folders/1-Fjq2tPhKeHp6SSmb6gPIvZjK8VR58Tj?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Studio logos <small>Drive</small></a></div>
+        <p>Orangenap Studio was founded in Porto, Portugal, by Diogo Sousa, a game developer and designer, and Rita Saraiva, an artist who also works as a camera operator in film and television. They met at university, where MIRAI #167 began as their final-year project in a Multimedia degree. It is now the studio's first official release.</p>
+        <p>The studio's goal is to build lore-rich worlds with addictive gameplay, taking bold creative risks and drawing inspiration from other media.</p>
+        <div class="logos studio-logos">
+          <figure><img src="assets/press/studio-orange.png" alt="Orangenap Studio logo, original colours" loading="lazy"><figcaption>Original</figcaption></figure>
+          <figure><img src="assets/press/studio-icon.png" alt="Orangenap Studio icon" loading="lazy"><figcaption>Icon</figcaption></figure>
+          <figure><img src="assets/press/studio-white.png" alt="Orangenap Studio logo, white" loading="lazy"><figcaption>White</figcaption></figure>
+          <figure class="light"><img src="assets/press/studio-black.png" alt="Orangenap Studio logo, black" loading="lazy"><figcaption>Black</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="sec" id="credits">
+        <h2>Credits</h2>
+        <dl class="credits">
+          <div class="lead-row"><dt>A game by</dt><dd>
+            <span class="lead"><b>Diogo Sousa</b><span class="who"><a href="https://x.com/diogommps" aria-label="Diogo Sousa on X"><svg class="i"><use href="#i-x"/></svg></a><button type="button" data-copy="LordFam" data-tip="Discord: LordFam" aria-label="Diogo Sousa on Discord: LordFam (copy)"><svg class="i"><use href="#i-discord"/></svg></button><a href="mailto:diogommpsousa@orangenapstudio.com" aria-label="Email Diogo Sousa"><svg class="i"><use href="#i-mail"/></svg></a></span><small>Creative director, programmer, designer</small></span>
+            <span class="lead"><b>Rita Saraiva</b><span class="who"><a href="https://www.instagram.com/ritasara.iva/" aria-label="Rita Saraiva on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a><button type="button" data-copy="ritacuja" data-tip="Discord: ritacuja" aria-label="Rita Saraiva on Discord: ritacuja (copy)"><svg class="i"><use href="#i-discord"/></svg></button><a href="mailto:rritasaraiva@gmail.com" aria-label="Email Rita Saraiva"><svg class="i"><use href="#i-mail"/></svg></a></span><small>Art director, artist</small></span>
+          </dd></div>
+          <div><dt>Animator</dt><dd>Matheus Garbin<span class="who"><a href="https://x.com/cazalski" aria-label="Matheus Garbin on X"><svg class="i"><use href="#i-x"/></svg></a><a href="https://www.instagram.com/Cazalski" aria-label="Matheus Garbin on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a><button type="button" data-copy="cazalski" data-tip="Discord: cazalski" aria-label="Matheus Garbin on Discord: cazalski (copy)"><svg class="i"><use href="#i-discord"/></svg></button><a href="mailto:cazalski@gmail.com" aria-label="Email Matheus Garbin"><svg class="i"><use href="#i-mail"/></svg></a></span></dd></div>
+          <div><dt>Additional background artist</dt><dd>Bruna Teixeira Batista<span class="who"><a href="https://x.com/apixelnoob" aria-label="Bruna Teixeira Batista on X"><svg class="i"><use href="#i-x"/></svg></a><a href="https://www.instagram.com/apixelnoob" aria-label="Bruna Teixeira Batista on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a></span></dd></div>
+          <div><dt>Sound design</dt><dd class="pair">
+            <span>Eduardo Arantes</span>
+            <span>Gustavo Coutinho</span>
+          </dd></div>
+          <div><dt>Music</dt><dd>João Magalhães<span class="who"><a href="https://www.youtube.com/@joaomagalhaes_music" aria-label="João Magalhães on YouTube"><svg class="i"><use href="#i-youtube"/></svg></a><a href="mailto:magalhaesjoao32@gmail.com" aria-label="Email João Magalhães"><svg class="i"><use href="#i-mail"/></svg></a></span></dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <!-- downloads -->
+    <div class="group" id="files">
+      <section class="sec downloads" id="downloads">
+        <h2>Downloads</h2>
+        <p>Full-resolution files, hosted on Google Drive.</p>
+        <div class="dl">
+          <a class="key" href="https://drive.google.com/drive/folders/1rgeZI67ITkMctusrDamkttu1h2SCwjaR?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Trailers <small>Drive</small></a>
+          <a class="key" href="https://drive.google.com/drive/folders/1Df2oYjSZqseTBTqDBclngk-3Vd9CIBTs?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Gameplay footage <small>Drive</small></a>
+          <a class="key" href="https://drive.google.com/drive/folders/1SFsiUl-q1TPAbSC7iWWHCJBYVOfJUhe0?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Screenshots <small>Drive</small></a>
+          <a class="key" href="https://drive.google.com/drive/folders/10yCCKl-Tk2_KTNXxtJWrqVez5o9vTD9l?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Key art <small>Drive</small></a>
+          <a class="key" href="https://drive.google.com/drive/folders/1H2l3q6MWM7lNfxBHlF6tcAhVQx6kLnxo?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Game logo <small>Drive</small></a>
+          <a class="key" href="https://drive.google.com/drive/folders/1-Fjq2tPhKeHp6SSmb6gPIvZjK8VR58Tj?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Studio logos <small>Drive</small></a>
+          <a class="key" href="https://drive.google.com/file/d/17kM_JaOeyGNMeKwIc1LaTRdLSg70rZII/view?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Layered key art <small>.psd</small></a>
+          <a class="key" href="https://typodermicfonts.com/ethnocentric/"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Logo font <small>Ethnocentric</small></a>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+</main>
+
+<a class="btn fab dl-all" id="fab" href="https://drive.google.com/drive/folders/1BJt9G1owlnbKt-j8xucyyn-uZfJ-cx1V?usp=drive_link" target="_blank" rel="noopener"><span><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg><b class="bt">Download press kit</b></span></a>
+
+<footer class="ft-bar">
+  <div class="ft-bar-in">
+    <span class="studio"><img src="assets/press/studio-orange.png" alt="Orangenap Studio" width="700" height="184" loading="lazy"><span>© 2026 · Porto, Portugal</span></span>
+    <a href="index.html">mirai167game.com</a>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="pv" aria-label="Previous image"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M9.5 1v10L2 6z"/></svg></button>
+  <img id="lbImg" alt="">
+  <button class="nx" aria-label="Next image"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1v10L10 6z"/></svg></button>
+  <button class="x" aria-label="Close"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.6 3.2 3.2 1.6 6 4.4l2.8-2.8 1.6 1.6L7.6 6l2.8 2.8-1.6 1.6L6 7.6l-2.8 2.8-1.6-1.6L4.4 6z"/></svg></button>
+  <p class="n" id="lbN"></p>
+</div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const pad=n=>String(n).padStart(2,'0');
+
+/* side menu */
+const fab=$('#fab'), foot=$('.ft-bar'), sn=$('#sitenav'), snLinks=$$('#sitenav .sn-m'), snSecs=snLinks.map(a=>$(a.getAttribute('href')));
+let snCur=-1, snTimer=0, snQueued=false;
+const top_=el=>el.getBoundingClientRect().top+scrollY;
+const snUpdate=()=>{snQueued=false; const y=scrollY+innerHeight*.4, N=snSecs.length, tops=snSecs.map(top_); let i=0;
+  tops.forEach((t,k)=>{if(t<=y) i=k});
+  const atEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-4; if(atEnd) i=N-1;
+  const f=i<N-1?Math.max(0,Math.min(1,(y-tops[i])/(tops[i+1]-tops[i]))):0;
+  sn.style.setProperty('--p',((i+f)/(N-1)).toFixed(4));
+  const past=scrollY>innerHeight*.45; sn.classList.toggle('show',past); fab.classList.toggle('show',past&&foot.getBoundingClientRect().top>innerHeight);
+  if(i!==snCur){snCur=i; snLinks.forEach((a,k)=>{a.classList.toggle('on',k===i); a.classList.toggle('done',k<i); k===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+    clearTimeout(snTimer); snLinks.forEach(a=>a.classList.remove('flash')); if(scrollY>40){snLinks[i].classList.add('flash'); snTimer=setTimeout(()=>snLinks[i].classList.remove('flash'),1400)}}};
+addEventListener('scroll',()=>{if(!snQueued){snQueued=true; requestAnimationFrame(snUpdate)}},{passive:true});
+addEventListener('resize',snUpdate); snUpdate();
+
+/* title scramble */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){ const h=$('#pkTitle'), T=h.textContent, GL='#%&*01<>/=+'; let busy=0;
+  h.setAttribute('aria-label',T);
+  const scramble=()=>{if(busy) return; busy=1; h.classList.add('rw'); const n=T.length; let f=0;
+    const id=setInterval(()=>{f++; const k=Math.max(0,n-Math.ceil(f*n/16));
+      h.textContent=[...T].map((ch,i)=>i<k&&ch!==' '?GL[Math.random()*GL.length|0]:ch).join('');
+      if(!k){clearInterval(id); h.textContent=T; h.classList.remove('rw'); busy=0}},40)};
+  h.addEventListener('mouseenter',scramble); setTimeout(scramble,500); }
+
+/* trailer picker */
+$$('.trl').forEach(list=>{const frame=list.parentElement.querySelector('iframe'); if(!frame) return; const items=$$('.trl-i',list);
+  const label=()=>items.forEach((b,k)=>{$('.trl-m em',b).textContent=b.classList.contains('on')?'Now playing':'Trailer '+pad(k+1)});
+  items.forEach(b=>{const im=b.querySelector('img'); im.addEventListener('error',()=>im.remove());
+    b.addEventListener('click',()=>{if(b.classList.contains('on')) return;
+      items.forEach(x=>{x.classList.toggle('on',x===b); x.setAttribute('aria-pressed',x===b)}); label();
+      frame.src='https://www.youtube.com/embed/'+encodeURIComponent(b.dataset.yt)+'?rel=0&autoplay=1'; frame.title='MIRAI #167 '+b.dataset.title})});
+  label()});
+
+/* copy color */
+$$('.sw button').forEach(b=>b.addEventListener('click',async()=>{const hex=b.dataset.hex;
+  const code=$('code',b); try{await navigator.clipboard.writeText(hex); code.textContent='Copied'}catch(e){}
+  $$('.sw button').forEach(x=>x.classList.toggle('ok',x===b)); clearTimeout(b._t); b._t=setTimeout(()=>{b.classList.remove('ok'); code.textContent=hex},1400)}));
+
+/* copy discord username */
+$$('.who button[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const u=b.dataset.copy;
+  try{await navigator.clipboard.writeText(u); b.dataset.tip='Copied'}catch(e){b.dataset.tip='Discord: '+u}
+  b.classList.add('ok'); clearTimeout(b._t); b._t=setTimeout(()=>{b.dataset.tip='Discord: '+u; b.classList.remove('ok')},1400)}));
+
+/* viewer */
+const lb=$('#lb'), lbImg=$('#lbImg'), lbN=$('#lbN'); let set=[], cur=0, back=null;
+const show=i=>{cur=(i+set.length)%set.length; const s=set[cur]; lbImg.src=s.currentSrc||s.src; lbImg.alt=s.alt; lbN.innerHTML='<b>'+pad(cur+1)+'</b> / '+pad(set.length)};
+const behind=v=>[...document.body.children].forEach(el=>{if(el!==lb) el.inert=v});
+const open=(list,i,kb)=>{set=list; back=kb?document.activeElement:null; show(i); lb.hidden=false; behind(true); document.body.style.overflow='hidden'; $('.x',lb).focus({preventScroll:true})};
+const close=()=>{lb.hidden=true; behind(false); document.body.style.overflow=''; if(back) back.focus({preventScroll:true}); else document.activeElement?.blur()};
+['#shots','#arts'].forEach(id=>{const list=$$(id+' img'); list.forEach((im,i)=>im.closest('button').addEventListener('click',e=>open(list,i,e.detail===0)))});
+$('.pv',lb).addEventListener('click',()=>show(cur-1));
+$('.nx',lb).addEventListener('click',()=>show(cur+1));
+$('.x',lb).addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(lb.hidden)return; if(e.key==='Escape')close(); if(e.key==='ArrowLeft')show(cur-1); if(e.key==='ArrowRight')show(cur+1)});
+}
+</script>
+</body>
+</html>
