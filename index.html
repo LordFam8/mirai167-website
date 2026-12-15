@@ -96,6 +96,9 @@ svg.ar{width:12px;height:12px;fill:currentColor;shape-rendering:crispEdges;flex:
 @keyframes chBlink{0%,100%{filter:drop-shadow(.2vw 0 0 transparent) drop-shadow(-.2vw 0 0 transparent) drop-shadow(0 .2vw 0 transparent) drop-shadow(0 -.2vw 0 transparent) brightness(1) saturate(1)}40%,65%{filter:drop-shadow(.2vw 0 0 var(--oc)) drop-shadow(-.2vw 0 0 var(--oc)) drop-shadow(0 .2vw 0 var(--oc)) drop-shadow(0 -.2vw 0 var(--oc)) brightness(1) saturate(1)}}
 .hero:not(.focus) .stage .ch.blink{animation:chBlink 1.5s ease-in-out infinite}
 .stage .ch.dim{filter:drop-shadow(.2vw 0 0 var(--o)) drop-shadow(-.2vw 0 0 var(--o)) drop-shadow(0 .2vw 0 var(--o)) drop-shadow(0 -.2vw 0 var(--o)) brightness(.75) saturate(.75)}
+.stage .fx{transform-origin:50% 100%;transition:transform .3s cubic-bezier(.2,.8,.2,1),filter .3s}
+.stage .ch:is(:hover,.on)+.fx{transform:scale(1.02)}
+.stage .ch.dim+.fx{filter:brightness(.75) saturate(.75)}
 .hs{position:absolute;z-index:3;width:34px;height:34px;translate:-50% -50%;padding:0;border:0;background:none;opacity:0;pointer-events:none}
 .hs:focus-visible{opacity:1;outline:2px solid var(--lime);outline-offset:2px}
 .hs[hidden]{display:none}
@@ -437,8 +440,8 @@ footer{position:relative}
       <div class="in i-e" style="--in:1.2s"><img class="st-e" src="assets/sprites/ball-i.webp" alt="" style="left:21%;top:12%;width:8%;--t:5.4s;--dl:-1s;--r0:8deg;--r1:-4deg"></div>
     </div>
     <div class="ly chars" data-depth="0">
-      <div class="in i-l"><img class="ch st-robot" data-tip="tipRobot" data-hs="hsRobot" data-pt=".272 -.015" data-card=".56" data-side="r" src="assets/hero/robot.webp" alt=""></div>
-      <div class="in i-r"><img class="ch st-jonas" data-tip="tipJonas" data-hs="hsJonas" data-pt=".713 -.005" data-card=".44" data-side="l" src="assets/hero/jonas.webp" alt=""></div>
+      <div class="in i-l"><img class="ch st-robot" data-tip="tipRobot" data-hs="hsRobot" data-pt=".272 -.015" data-card=".56" data-side="r" src="assets/hero/robot.webp?v=2" alt=""><img class="fx st-robot" src="assets/hero/robot-lines.webp" alt=""></div>
+      <div class="in i-r"><img class="ch st-jonas" data-tip="tipJonas" data-hs="hsJonas" data-pt=".713 -.005" data-card=".44" data-side="l" src="assets/hero/jonas.webp?v=2" alt=""><img class="fx st-jonas" src="assets/hero/jonas-lines.webp" alt=""></div>
     </div>
     <div class="ly" data-depth="1.3">
       <div class="in i-e" style="--in:1.4s"><img class="st-e bat" src="assets/sprites/bat-ii.webp" alt="" style="left:3%;top:14%;width:10.5%;--t:4.2s;--r0:-8deg;--r1:2deg"></div>
@@ -530,7 +533,7 @@ footer{position:relative}
         <article class="tl-item" id="tlp1" role="tabpanel" aria-labelledby="tlt1"><h3>Fast, flexible combat</h3><p>Take down or slip past enemies in a variety of ways: engage in melee combat, deflect gunfire right back at them, throw objects from the environment, or use classic runner moves like jumping, sliding, and dashing.</p></article>
         <article class="tl-item" id="tlp2" role="tabpanel" aria-labelledby="tlt2"><h3>Don't restart, just rewind</h3><p>Turn back time to undo a mistake, fix what went wrong, and give it another shot.</p></article>
         <article class="tl-item" id="tlp3" role="tabpanel" aria-labelledby="tlt3"><h3>Grow stronger every run</h3><p>Unlock new abilities and upgrade both characters through a progression system that adapts to the way you play.</p></article>
-        <article class="tl-item" id="tlp4" role="tabpanel" aria-labelledby="tlt4"><h3>A story told on the run</h3><p>A mysterious story unfolds through cinematic moments woven seamlessly into gameplay, building to an unexpected conclusion. In a future ruled by intelligent robots, Jonas must confront the machines he helped create - while MIRAI #167 is sent back in time to stop him and alter history.</p></article>
+        <article class="tl-item" id="tlp4" role="tabpanel" aria-labelledby="tlt4"><h3>A story told on the run</h3><p>In a future ruled by intelligent robots, Jonas must confront the machines he helped create - while MIRAI #167 is sent back in time to stop him and alter history.</p></article>
         <div class="tl-nav">
           <button class="tl-prev" aria-label="Previous feature"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1h1.6v10H1zM11 1.2v9.6L3.6 6z"/></svg></button>
           <button class="tl-pp" aria-label="Pause"><svg class="ic-pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1h2.4v10H2.5zM7.1 1h2.4v10H7.1z"/></svg><svg class="ic-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1v10l8-5z"/></svg></button>
