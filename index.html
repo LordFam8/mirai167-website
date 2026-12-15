@@ -402,10 +402,12 @@ footer{position:relative}
  .tl-node b{width:30px;height:30px}
  .tl-node b::before{width:11px;height:11px}
  .tl-line{top:24px}.tl-knob{top:25px}
- .tl-nav button{height:46px;min-width:46px}
- .tl-nav .tl-prev,.tl-nav .tl-next{display:none}
- .tl-nav .tl-rw{margin-left:0}
+ .tl-nav{gap:8px}
+ .tl-nav button{height:46px;min-width:44px;padding:0 10px}
+ .tl-nav .tl-rw{flex:1 0 auto;max-width:280px;justify-content:center;gap:10px;margin-left:0;padding:0 8px;white-space:nowrap}
  .top{padding:10px}
+ .top .soc{flex-wrap:nowrap}
+ .top .soc a{width:min(44px,calc((100vw - 166px) / 4))}
  .top .soc li.opt{display:none}
  .btn .bt{font-size:26px}
  .shots,.shots-row{gap:6px}
@@ -461,10 +463,10 @@ footer{position:relative}
     <ul class="soc">
       <li><a href="https://discord.gg/qmnrTgnQ9r" aria-label="Discord"><svg class="i"><use href="#i-discord"/></svg></a></li>
       <li><a href="https://x.com/orangenapstudio" aria-label="X"><svg class="i"><use href="#i-x"/></svg></a></li>
-      <li><a href="https://bsky.app/profile/orangenapstudio.bsky.social" aria-label="Bluesky"><svg class="i"><use href="#i-bluesky"/></svg></a></li>
-      <li><a href="https://www.instagram.com/orangenapstudio" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a></li>
-      <li class="opt"><a href="https://www.tiktok.com/@orangenapstudio" aria-label="TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a></li>
-      <li class="opt"><a href="https://www.youtube.com/@orangenapstudio" aria-label="YouTube"><svg class="i"><use href="#i-youtube"/></svg></a></li>
+      <li class="opt"><a href="https://bsky.app/profile/orangenapstudio.bsky.social" aria-label="Bluesky"><svg class="i"><use href="#i-bluesky"/></svg></a></li>
+      <li class="opt"><a href="https://www.instagram.com/orangenapstudio" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@orangenapstudio" aria-label="TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@orangenapstudio" aria-label="YouTube"><svg class="i"><use href="#i-youtube"/></svg></a></li>
     </ul>
     <a class="pk" href="presskit"><span>Press kit</span><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM2 3h1v1H2zM4 3h1v1H4zM5 2h1v1H5zM3 4h1v1H3zM0 6h7v1H0z"/></svg></a>
   </nav>
