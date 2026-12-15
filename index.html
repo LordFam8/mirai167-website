@@ -91,13 +91,14 @@ svg.ar{width:12px;height:12px;fill:currentColor;shape-rendering:crispEdges;flex:
 .stage .ch{--o:transparent;pointer-events:auto;cursor:pointer;transform-origin:50% 100%;filter:drop-shadow(.2vw 0 0 var(--o)) drop-shadow(-.2vw 0 0 var(--o)) drop-shadow(0 .2vw 0 var(--o)) drop-shadow(0 -.2vw 0 var(--o)) brightness(1) saturate(1);transition:transform .3s cubic-bezier(.2,.8,.2,1),filter .3s}
 .hero{--c-mirai:#ff7070;--c-jonas:#8aa8ff}
 .stage .st-robot{--oc:var(--c-mirai)}.stage .st-jonas{--oc:var(--c-jonas)}
-.stage .ch:hover,.stage .ch.on{--o:var(--oc);transform:scale(1.02);filter:drop-shadow(.2vw 0 0 var(--o)) drop-shadow(-.2vw 0 0 var(--o)) drop-shadow(0 .2vw 0 var(--o)) drop-shadow(0 -.2vw 0 var(--o)) brightness(1.05) saturate(1)}
+.stage .ch.on{--o:var(--oc);transform:scale(1.02);filter:drop-shadow(.2vw 0 0 var(--o)) drop-shadow(-.2vw 0 0 var(--o)) drop-shadow(0 .2vw 0 var(--o)) drop-shadow(0 -.2vw 0 var(--o)) brightness(1.05) saturate(1)}
+@media (hover:hover){.stage .ch:hover{--o:var(--oc);transform:scale(1.02);filter:drop-shadow(.2vw 0 0 var(--o)) drop-shadow(-.2vw 0 0 var(--o)) drop-shadow(0 .2vw 0 var(--o)) drop-shadow(0 -.2vw 0 var(--o)) brightness(1.05) saturate(1)}.stage .ch:hover+.fx{transform:scale(1.02)}}
 /* animate filter directly, animating --o breaks the hover in Chrome */
 @keyframes chBlink{0%,100%{filter:drop-shadow(.2vw 0 0 transparent) drop-shadow(-.2vw 0 0 transparent) drop-shadow(0 .2vw 0 transparent) drop-shadow(0 -.2vw 0 transparent) brightness(1) saturate(1)}40%,65%{filter:drop-shadow(.2vw 0 0 var(--oc)) drop-shadow(-.2vw 0 0 var(--oc)) drop-shadow(0 .2vw 0 var(--oc)) drop-shadow(0 -.2vw 0 var(--oc)) brightness(1) saturate(1)}}
 .hero:not(.focus) .stage .ch.blink{animation:chBlink 1.5s ease-in-out infinite}
 .stage .ch.dim{filter:drop-shadow(.2vw 0 0 var(--o)) drop-shadow(-.2vw 0 0 var(--o)) drop-shadow(0 .2vw 0 var(--o)) drop-shadow(0 -.2vw 0 var(--o)) brightness(.75) saturate(.75)}
 .stage .fx{transform-origin:50% 100%;transition:transform .3s cubic-bezier(.2,.8,.2,1),filter .3s}
-.stage .ch:is(:hover,.on)+.fx{transform:scale(1.02)}
+.stage .ch.on+.fx{transform:scale(1.02)}
 .stage .ch.dim+.fx{filter:brightness(.75) saturate(.75)}
 .hs{position:absolute;z-index:3;width:34px;height:34px;translate:-50% -50%;padding:0;border:0;background:none;opacity:0;pointer-events:none}
 .hs:focus-visible{opacity:1;outline:2px solid var(--lime);outline-offset:2px}
@@ -698,7 +699,8 @@ const showTip=ch=>{clearTimeout(tipT); ch.classList.remove('blink'); if(tipOpen&
 const hideTip=ch=>{clearTimeout(tipT); tipT=setTimeout(()=>hideNow(ch),140)};
 chars.forEach(ch=>{const hs=hsOf(ch);
   ch.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse') showTip(ch)}); ch.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse') hideTip(ch)});
-  ch.addEventListener('click',e=>{e.stopPropagation(); if(e.pointerType==='mouse') return showTip(ch); tipOpen===ch?hideNow(ch):showTip(ch)});
+  ch.addEventListener('pointerdown',e=>{ch._pt=e.pointerType});
+  ch.addEventListener('click',e=>{e.stopPropagation(); if((ch._pt||e.pointerType)==='mouse') return showTip(ch); tipOpen===ch?hideNow(ch):showTip(ch)});
   hs.addEventListener('focus',()=>showTip(ch)); hs.addEventListener('blur',()=>hideTip(ch))});
 document.addEventListener('click',()=>{if(tipOpen) hideNow(tipOpen)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tipOpen) hideNow(tipOpen)});

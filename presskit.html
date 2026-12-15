@@ -262,6 +262,12 @@ p{margin:0 0 1em}
  .art,.credits,.lead-row dd{grid-template-columns:minmax(0,1fr)}
  .logos{grid-template-columns:repeat(2,minmax(0,1fr))}
  .logos.one figure{grid-column:auto}
+ .downloads{padding:22px 16px 24px}
+ .dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px}
+ .dl .key{display:grid;grid-template-columns:minmax(0,1fr) 11px;align-content:center;align-items:center;gap:8px 6px;height:66px;padding:0 11px 0 12px}
+ .dl .key small{grid-area:2/1}
+ .dl .key svg{grid-area:2/2}
+ .dl .key:last-child:nth-child(odd){grid-column:1/-1}
  .sw{grid-template-columns:minmax(0,1fr);gap:8px}
  .sw button{grid-template-columns:64px minmax(0,1fr);column-gap:14px;row-gap:2px;padding:0}
  .sw i{grid-row:1/4;aspect-ratio:auto;height:100%;margin:0}
@@ -272,6 +278,8 @@ p{margin:0 0 1em}
  .lb{grid-template-columns:minmax(0,1fr);padding:60px 8px 80px}
  .lb .pv,.lb .nx{position:absolute;bottom:16px}.lb .pv{left:16px}.lb .nx{right:16px}
 }
+@media (max-width:374px){.dl .key{font-size:18px}}
+@media (max-width:350px){.dl .key{font-size:16px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -467,11 +475,11 @@ p{margin:0 0 1em}
           </dd></div>
           <div><dt>Animator</dt><dd>Matheus Garbin<span class="who"><a href="https://x.com/cazalski" aria-label="Matheus Garbin on X"><svg class="i"><use href="#i-x"/></svg></a><a href="https://www.instagram.com/Cazalski" aria-label="Matheus Garbin on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a><button type="button" data-copy="cazalski" data-tip="Discord: cazalski" aria-label="Matheus Garbin on Discord: cazalski (copy)"><svg class="i"><use href="#i-discord"/></svg></button><a href="mailto:cazalski@gmail.com" aria-label="Email Matheus Garbin"><svg class="i"><use href="#i-mail"/></svg></a></span></dd></div>
           <div><dt>Additional background artist</dt><dd>Bruna Teixeira Batista<span class="who"><a href="https://x.com/apixelnoob" aria-label="Bruna Teixeira Batista on X"><svg class="i"><use href="#i-x"/></svg></a><a href="https://www.instagram.com/apixelnoob" aria-label="Bruna Teixeira Batista on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a></span></dd></div>
+          <div><dt>Music</dt><dd>João Magalhães<span class="who"><a href="https://www.youtube.com/@joaomagalhaes_music" aria-label="João Magalhães on YouTube"><svg class="i"><use href="#i-youtube"/></svg></a><a href="mailto:magalhaesjoao32@gmail.com" aria-label="Email João Magalhães"><svg class="i"><use href="#i-mail"/></svg></a></span></dd></div>
           <div><dt>Sound design</dt><dd class="pair">
             <span>Eduardo Arantes<span class="who"><a href="https://www.eduardoarantes.com/pt" aria-label="Eduardo Arantes's website"><svg class="i"><use href="#i-web"/></svg></a><a href="https://x.com/eduarantes95" aria-label="Eduardo Arantes on X"><svg class="i"><use href="#i-x"/></svg></a><a href="https://www.instagram.com/eduardoarantes_" aria-label="Eduardo Arantes on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a><a href="https://www.youtube.com/@eduardoarantes" aria-label="Eduardo Arantes on YouTube"><svg class="i"><use href="#i-youtube"/></svg></a></span></span>
             <span>Gustavo Coutinho<span class="who"><a href="https://www.abrasounds.com/" aria-label="Gustavo Coutinho's website"><svg class="i"><use href="#i-web"/></svg></a><a href="https://x.com/abrasounds" aria-label="Gustavo Coutinho on X"><svg class="i"><use href="#i-x"/></svg></a><a href="https://www.instagram.com/abra_sounds" aria-label="Gustavo Coutinho on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a><a href="https://abrasounds.bandcamp.com/" aria-label="Gustavo Coutinho on Bandcamp"><svg class="i"><use href="#i-bandcamp"/></svg></a></span></span>
           </dd></div>
-          <div><dt>Music</dt><dd>João Magalhães<span class="who"><a href="https://www.youtube.com/@joaomagalhaes_music" aria-label="João Magalhães on YouTube"><svg class="i"><use href="#i-youtube"/></svg></a><a href="mailto:magalhaesjoao32@gmail.com" aria-label="Email João Magalhães"><svg class="i"><use href="#i-mail"/></svg></a></span></dd></div>
         </dl>
       </section>
     </div>
@@ -485,9 +493,9 @@ p{margin:0 0 1em}
           <a class="key" href="https://drive.google.com/drive/folders/1rgeZI67ITkMctusrDamkttu1h2SCwjaR?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Trailers <small>Drive</small></a>
           <a class="key" href="https://drive.google.com/drive/folders/1SFsiUl-q1TPAbSC7iWWHCJBYVOfJUhe0?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Screenshots <small>Drive</small></a>
           <a class="key" href="https://drive.google.com/drive/folders/10yCCKl-Tk2_KTNXxtJWrqVez5o9vTD9l?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Key art <small>Drive</small></a>
+          <a class="key" href="https://drive.google.com/file/d/17kM_JaOeyGNMeKwIc1LaTRdLSg70rZII/view?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Layered key art <small>.psd</small></a>
           <a class="key" href="https://drive.google.com/drive/folders/1H2l3q6MWM7lNfxBHlF6tcAhVQx6kLnxo?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Game logo <small>Drive</small></a>
           <a class="key" href="https://drive.google.com/drive/folders/1-Fjq2tPhKeHp6SSmb6gPIvZjK8VR58Tj?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Studio logos <small>Drive</small></a>
-          <a class="key" href="https://drive.google.com/file/d/17kM_JaOeyGNMeKwIc1LaTRdLSg70rZII/view?usp=drive_link" target="_blank" rel="noopener"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Layered key art <small>.psd</small></a>
           <a class="key" href="https://typodermicfonts.com/ethnocentric/"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v4H3zM1 2h1v1H1zM5 2h1v1H5zM2 3h1v1H2zM4 3h1v1H4zM0 6h7v1H0z"/></svg>Logo font <small>Ethnocentric</small></a>
         </div>
       </section>
