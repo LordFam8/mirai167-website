@@ -81,12 +81,11 @@ svg.ar{width:12px;height:12px;fill:currentColor;shape-rendering:crispEdges;flex:
  .stage .st-jonas{width:calc(var(--cw) * .973);left:71.5vw;top:calc(85.4vw - var(--cw) * 1.63)}
  .stage .st-e[src*="ball-i."]{left:24vw!important;top:calc(var(--head) - 15vw)!important;width:12vw!important}
  .stage .st-e[src*="sneizer"]{left:74vw!important;top:max(calc(85.4vw - var(--feet) + 66px),calc(var(--head) - 23vw))!important;width:17vw!important}
- .stage .st-e[src*="bat-iii"]{left:60vw!important;top:calc(var(--head) - 34vw)!important;width:8vw!important}
+ .stage .st-e[src*="bat-iii"]{display:none}
  .stage .st-e[src*="bat-i."]{left:97vw!important;top:calc(var(--head) - 27vw)!important;width:15vw!important}
 }
 @media (min-aspect-ratio:27/50) and (max-aspect-ratio:4/5){
- .stage .st-e[src*="ball-i."],.stage .st-e[src*="bat-i"]{display:none}
- .stage .st-e[src*="sneizer"]{left:68.5vw!important;width:11.5vw!important}
+ .stage .st-e{display:none}
 }
 /* characters */
 .stage .ch{--o:transparent;pointer-events:auto;cursor:pointer;transform-origin:50% 100%;filter:drop-shadow(.2vw 0 0 var(--o)) drop-shadow(-.2vw 0 0 var(--o)) drop-shadow(0 .2vw 0 var(--o)) drop-shadow(0 -.2vw 0 var(--o)) brightness(1) saturate(1);transition:transform .3s cubic-bezier(.2,.8,.2,1),filter .3s}
